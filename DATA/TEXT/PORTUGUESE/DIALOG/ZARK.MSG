@@ -152,7 +152,7 @@
 {245}{}{Porque eu faço bem o meu trabalho. Eu matei três scum Apocalypse no último mês. Ninguém me dá merda. Você quer?}
 {246}{}{Estou impressionado. Um cara como você deve conhecer a história real sobre o que está acontecendo por aqui ..}
 {247}{}{Apocalipse, eh? Eles deveriam ser duros?}
-{248}{}{três}{ Isso é tudo? Você deve ver meu bodycount!}
+{248}{}{Três? Isso é tudo? Você deve ver meu bodycount!}
 {249}{}{Nope.}
 {250}{}{Eu aposto que o seu não gritou tão alto quanto o meu. Eu gosto quando eles gritam.}
 {251}{}{Ei! Um cara com uma arma ainda é um cara com uma arma! Você acha que pode fazer melhor?}

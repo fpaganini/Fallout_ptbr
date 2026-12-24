@@ -10,7 +10,7 @@
 {106}{}{Esta casa está fora dos limites para quem gosta de você.}
 # "You are not permitted to enter the house."
 
-{107}{}{What the… Get em!}
+{107}{}{Mas que... Peguem!}
 {108}{}{Você cometeu um grande erro ao chegar aqui!}
 {109}{}{O que você está fazendo aqui? Você é carne morta.}
 # "You're dead meat" == "i'm going to kill you"

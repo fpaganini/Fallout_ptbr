@@ -61,7 +61,7 @@
 {160}{Rhom22}{Eu não alimento rumores.}
 {161}{}{Ah vamos, apenas um? Por favor?}
 {162}{}{Certo.}
-{163}{Rhom23}{The Hub and the Boneyard are south, mountains are east, and desolate wasteland north. Whoever goes there never returns.}
+{163}{Rhom23}{O Hub e Boneyard ficam ao sul, as montanhas ficam a leste e, ao norte, só há terras desoladas. Quem vai para lá nunca volta.}
 {164}{Rhom24}{Ponha isso de volta agora!}
 {165}{Rhom25}{Isso o que nos fazemos com criminosos...}
 {166}{Rhom26}{Pare com isso!}

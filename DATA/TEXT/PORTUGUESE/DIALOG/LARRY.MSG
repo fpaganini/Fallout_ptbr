@@ -19,7 +19,7 @@
 
 {1100}{}{Eu não sei.}
 {1101}{}{Você de pe nela.}
-{1102}{}{He's a wus. We should just wipe out him and his ghouls.}
+{1102}{}{Ele é um frouxo. Devíamos acabar logo com ele e com os carniçais dele.}
 {1103}{}{That's here.}
 {1104}{}{Eu não sei.}
 {1105}{}{Ele é chefe do Harry.}

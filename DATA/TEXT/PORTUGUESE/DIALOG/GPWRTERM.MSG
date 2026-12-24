@@ -1,168 +1,97 @@
-{100}{}{System:
-                                                         Primary Power:                  OFF-LINE
-                           Secondary Power:               ON-LINE}
-{101}{}{Power Management}
-{102}{}{P*w*r*M*n*g*m*nt}
-{103}{}{Exit}
-{104}{}{Power Systems Management}
-{105}{}{Primary Power}
-{106}{}{Emergency Power}
-{107}{}{BACK}
-{108}{}{Primary Power Management:       OFF-LINE}
-{109}{}{Reinitialize Primary Power}
-{110}{}{BACK}
-{111}{}{Primary Power Management:
-                                          ERROR! ERROR! ERROR!
-                                               Primary System Initialization Failed}
-{112}{}{Diagnose}
-{113}{}{BACK}
-{114}{}{Failure:        Generator Level 6
-                                       0 Feed Return:  Inoperable
-                                          Service Needed}
-{115}{}{BACK}
-{116}{}{Emergency Power Management:     ON-LINE}
-{117}{}{Disable Emergency Power}
-{118}{}{BACK}
-{119}{}{System:
-                                                         Primary Power:                  ON-LINE
-                           Emergency Power:                ON STANDBY}
-{120}{}{Power Management}
-{121}{}{Exit}
-{122}{}{Primary Power Management:       ON-LINE}
-{123}{}{Disable Primary Power}
-{124}{}{BACK}
-{125}{}{System:
-                                                         Primary Power:                  ON-LINE}
-{126}{}{d*s*bl* pr*m*ry p*w*r}
-{127}{}{Disable Primary Power}
-{128}{}{Exit}
-{129}{}{P*w*r S*st*ms M*n*g*m*nt}
-{130}{}{pr*m*ry p*w*r}
-{131}{}{*m*rg*ncy p**er}
-{132}{}{BACK}
-{133}{}{pr*m*r p*w*r m*n*g*m*n*}
-{134}{}{r**n*t**l*z* pr*m*ry p*w*r}
-{135}{}{BACK}
-{136}{}{pr*m*r* p*w*r m*n*g*m*nt:
-                                          *RR*R! *RR*R! *RR*R*!
-                                              g*n*r*t*r n**ds r*p**r}
-{137}{}{BACK}
-{138}{}{*m*rg*nc* p*w*r m*n*g*m*nt:     *N-L*N*}
-{139}{}{System:
-                                                         Primary Power:                  OFF-LINE
-                           Emergency Power:               OFF-LINE}
-{140}{}{Enable Emergency Power}
-{141}{}{d**gn*s* pr*m*r* p*w*r}
-{142}{}{pr*m*r* p*w*r *v*l**t**n}
-{143}{}{*n*bl* *m*rg*nc* p*w*r}
-{144}{}{p*w*r m*n*g*m*nt r*s*rc*}
-{145}{}{Exit}
-{146}{}{S*st*m *rr*r!
-                                                         *nv*l*d *s*r. n*t*f* *dm*n*str*t**n.
-                          S*st*m h*lt*d.}
-{147}{}{Exit}
-{148}{}{d*s*bl* *m*rg*nc* p*w*r}
+{100}{}{Sistema:                                                         Energia principal:                  DESLIGADA                           Energia secundária:               ATIVA}
+{101}{}{Controle de energia}
+{102}{}{C*ntr*l* d* *n*rg**}
+{103}{}{Sair}
+{104}{}{Controle dos sistemas de energia}
+{105}{}{Energia principal}
+{106}{}{Energia de emergência}
+{107}{}{VOLTAR}
+{108}{}{Controle da energia principal:       DESLIGADA}
+{109}{}{Reiniciar energia principal}
+{110}{}{VOLTAR}
+{111}{}{Controle da energia principal:                                          ERRO! ERRO! ERRO!                                               Falha ao iniciar o sistema principal}
+{112}{}{Diagnosticar}
+{113}{}{VOLTAR}
+{114}{}{Falha:        Gerador do nível 6                                       Retorno da linha 0:  Inoperante                                          Requer manutenção}
+{115}{}{VOLTAR}
+{116}{}{Controle da energia de emergência:     ATIVA}
+{117}{}{Desativar energia de emergência}
+{118}{}{VOLTAR}
+{119}{}{Sistema:                                                         Energia principal:                  ATIVA                           Energia de emergência:                EM ESPERA}
+{120}{}{Controle de energia}
+{121}{}{Sair}
+{122}{}{Controle da energia principal:       ATIVA}
+{123}{}{Desativar energia principal}
+{124}{}{VOLTAR}
+{125}{}{Sistema:                                                         Energia principal:                  ATIVA}
+{126}{}{D*s*t*v*r *n*rg** pr*nc*p*l}
+{127}{}{Desativar energia principal}
+{128}{}{Sair}
+{129}{}{C*ntr*l* d*s s*st*m*s d* *n*rg**}
+{130}{}{*n*rg** pr*nc*p*l}
+{131}{}{*n*rg** d* *m*rg*nc**}
+{132}{}{VOLTAR}
+{133}{}{C*ntr*l* d* *n*rg** pr*nc*p*l}
+{134}{}{R**n*c**r *n*rg** pr*nc*p*l}
+{135}{}{VOLTAR}
+{136}{}{C*ntr*l* d* *n*rg** pr*nc*p*l:                                          *RR*! *RR*! *RR*!                                              G*r*d*r pr*c*s* d* r*p*r*}
+{137}{}{VOLTAR}
+{138}{}{C*ntr*l* d* *n*rg** d* *m*rg*nc**:     *T*V*}
+{139}{}{Sistema:                                                         Energia principal:                  DESLIGADA                           Energia de emergência:               DESLIGADA}
+{140}{}{Ativar energia de emergência}
+{141}{}{D**gn*st*c*r *n*rg** pr*nc*p*l}
+{142}{}{*v*l**ç** d* *n*rg** pr*nc*p*l}
+{143}{}{*t*v*r *n*rg** d* *m*rg*nc**}
+{144}{}{R*c*rs* d* c*ntr*l* d* *n*rg**}
+{145}{}{Sair}
+{146}{}{*rr* d* s*st*m*!                                                         *s**r** *nv*l*d*. *v*s* * *dm*n*str*ç**.                          S*st*m* *nt*rr*mp*d*.}
+{147}{}{Sair}
+{148}{}{D*s*t*v*r *n*rg** d* *m*rg*nc**}
 
-{200}{}{Grant me access to the Mainframe.}
-{201}{}{Access denied. Terminating input.}
-{202}{}{Access Granted.}
-{203}{}{Main Menu}
-{204}{}{Exit Mainframe}
-{205}{}{Terminate Program}
-{206}{}{Select Option}
-{207}{}{Base Information}
-{208}{}{Security Information}
-{209}{}{Research Information}
-{210}{}{Power Terminus}
-{211}{}{West Tech Research Facility:
-                                             Founded in 2002 as a private contractor for the
- United States government, the company initially consisted of two divisions--
-the Advanced Weapons Research and the Biomedical Sciences divisions.}
-{241}{}{ In 2069,
- West Tech was the single largest contractor for the United States government;
- its largest contract being Powered Infantry Armor Model T-51b. }
-{242}{}{In light of
- significant advances in 2076 by the NBC on the Pan-Immunity Virion Project,
- the United States Defense Department, in fear of international espionage,}
-{243}{}{ moved a team onto the site to secure and oversee the project, now dubbed the
- FEV (Forced Evolutionary Virus) project.}
-{212}{}{Security:
-                                                     Security Robots: Active}
-{213}{}{Security:
-                                                     Security Robots: Inactive}
-{214}{}{Deactivate Security Robots}
-{215}{}{Activate Security Robots}
-{216}{}{Research:
-                                                     Records most current at West Tech Research Facility}
-{217}{}{Research Division Employees Records}
-{218}{}{Power Armor. Status: Complete}
-{219}{}{FEV (Force Evolutionary Virus). Status: Pending }
-{220}{}{Research Personnel Records}
-{221}{}{Robert Anderson
-                                                     Research Assistant
-                                                 Security Clearance: Blue
-                                    Stationed: Mariposa Military Base}
-{222}{}{Nick Davis
-                                                     Director of NBC Division of West Tech Research
-               Security Clearance: Blue
-                                            Stationed: West Tech Research Facility}
-{223}{}{John Isaac
-                                                     Research Assistant
-                                             Security Clearance: Red
-                                    Stationed: West Tech Research Facility}
-{224}{}{Steve Remco
-                                                     Research Assistant
-                                             Security Clearance: Blue
-                                    Stationed: Mariposa Military Base}
-{225}{}{Charles Rignhold
-                                                     Research Head of Laser Development
-                           Security Clearance: Blue
-                                       Stationed: West Tech Research Facility}
-{226}{}{Michele Santose
-                                                     Lab Technician
-                                                     Security Clearance: Red
-                                        Stationed: West Tech Research Facility}
-{227}{}{Erin Shellman
-                                                           Lab Technician
-                                                     Security Clearance: Blue
-                                        Stationed: Mariposa Military Base}
-{228}{}{Leon VonFelden
-                                                     Research Head of FEV
-                                       Security Clearance: Blue
-                                       Stationed: Mariposa Military Base}
-{229}{}{Download Records to PIPBoy}
-{230}{}{BACK}
-{231}{}{Power Armor Specs:
-                                                     The T-51b Powered Infantry
- Armor is designed with the latest passive defense features for both civilian and
- military disturbances. }
-{250}{}{The back-mounted TX-28 MircoFusion Pack generates 60,000 Watts to power
- the HiFlo hydraulic systems built into the frame of the suit. }
-{251}{}{Made of the latest poly-laminate composite, the T-51b shell is lightweight
- and capable of absorbing over 2500 Joules of kinetic impact. }
-{252}{}{The 10 micron silver ablative coating can reflect laser and radiation
- emissions without damage to the composite subsurface.}
-{232}{}{FEV Summary Digest:
-                                                     2073. As China became increasingly aggressive with their use of
- biological weapons, the United States government felt that a countermeasure was needed. The
- Pan-Immunity Virion Project (PVP) was officially formed September 15, 2073. }
-{233}{}{2075. It became clear that the best way to combat the newly created
- biological weapons was to alter uninfected DNA só that it was no longer susceptible to standard
- viral infection.}
-{234}{}{2076. Unforseen side effects began surfacing in early 2076 with the
- PVP. Animal test subjects began showing an abnormal growth rate accompanied by increased brain
- activity. }
-{235}{}{The U.S. government took notice of these discoveries, and in the interests of national
- security, moved a team on-site to secure and oversee the project, which was now dubbed the FEV
- (Forced Evolutionary Virus) project.}
-{236}{}{2077. FEV nears completion. Test on lab animals are at a near 100%
- success rate. Size and muscle density increase approximately 60%, and the protential intelligence
- increase by 200%. }
-{237}{}{Effects upon human subjects remain unknown; although they are theoretically
- promising. }
-{238}{}{The military, wishing to continue further testing, builds a large facility at the
- Mariposa military installation in central California. At this new facility, testing of the FEV
- virus continues on volunteer subjects from the military.}
-{239}{}{Command Received:
-                           Command Executed}
-{240}{}{Access Denied}
+{200}{}{Solicitar acesso ao computador central.}
+{201}{}{Acesso negado. Encerrando a sessão.}
+{202}{}{Acesso concedido.}
+{203}{}{Menu principal}
+{204}{}{Sair do computador central}
+{205}{}{Encerrar programa}
+{206}{}{Selecione uma opção}
+{207}{}{Informações da base}
+{208}{}{Informações de segurança}
+{209}{}{Informações de pesquisa}
+{210}{}{Terminal de energia}
+{211}{}{Centro de pesquisa da West Tech:                                             Fundada em 2002 como contratada privada do governo dos Estados Unidos, a empresa começou com duas divisões: Pesquisa de Armamentos Avançados e Ciências Biomédicas.}
+{241}{}{Em 2069, a West Tech era a maior contratada do governo dos Estados Unidos. Seu maior contrato era o da Armadura Potente de Infantaria modelo T-51b.}
+{242}{}{Após avanços importantes da divisão NBC no Projeto Vírion de Imunidade Total, em 2076, o Departamento de Defesa dos Estados Unidos, temendo espionagem internacional,}
+{243}{}{enviou uma equipe ao local para proteger e supervisionar o projeto, que passou a se chamar VEF (Vírus Evolucionário Forçado).}
+{212}{}{Segurança:                                                     Robôs de segurança: ativos}
+{213}{}{Segurança:                                                     Robôs de segurança: inativos}
+{214}{}{Desativar robôs de segurança}
+{215}{}{Ativar robôs de segurança}
+{216}{}{Pesquisa:                                                     Os registros mais recentes estão no centro de pesquisa da West Tech}
+{217}{}{Registros de funcionários da divisão de pesquisa}
+{218}{}{Armadura Potente. Status: concluída}
+{219}{}{VEF (Vírus Evolucionário Forçado). Status: pendente}
+{220}{}{Registros da equipe de pesquisa}
+{221}{}{Robert Anderson                                                     Assistente de pesquisa                                                 Nível de acesso: azul                                    Lotação: Base Militar Mariposa}
+{222}{}{Nick Davis                                                     Diretor da divisão NBC de pesquisa da West Tech               Nível de acesso: azul                                            Lotação: centro de pesquisa da West Tech}
+{223}{}{John Isaac                                                     Assistente de pesquisa                                             Nível de acesso: vermelho                                    Lotação: centro de pesquisa da West Tech}
+{224}{}{Steve Remco                                                     Assistente de pesquisa                                             Nível de acesso: azul                                    Lotação: Base Militar Mariposa}
+{225}{}{Charles Rignhold                                                     Chefe de pesquisa e desenvolvimento de lasers                           Nível de acesso: azul                                       Lotação: centro de pesquisa da West Tech}
+{226}{}{Michele Santose                                                     Técnica de laboratório                                                     Nível de acesso: vermelho                                        Lotação: centro de pesquisa da West Tech}
+{227}{}{Erin Shellman                                                           Técnica de laboratório                                                     Nível de acesso: azul                                        Lotação: Base Militar Mariposa}
+{228}{}{Leon VonFelden                                                     Chefe de pesquisa do VEF                                       Nível de acesso: azul                                       Lotação: Base Militar Mariposa}
+{229}{}{Baixar registros para o Pip-Boy}
+{230}{}{VOLTAR}
+{231}{}{Especificações da Armadura Potente:                                                     A armadura de infantaria T-51b foi projetada com os recursos mais modernos de defesa passiva para enfrentar conflitos civis e militares.}
+{250}{}{O conjunto de microfusão TX-28, montado nas costas, gera 60.000 watts para alimentar os sistemas hidráulicos HiFlo integrados à estrutura da armadura.}
+{251}{}{Feito de um compósito polilaminado de última geração, o casco da T-51b é leve e consegue absorver mais de 2.500 joules de impacto cinético.}
+{252}{}{O revestimento ablativo de prata, com 10 micrômetros de espessura, consegue refletir disparos a laser e emissões de radiação sem danificar o compósito sob a superfície.}
+{232}{}{Resumo do VEF:                                                     2073. Conforme a China usava armas biológicas de maneira cada vez mais agressiva, o governo dos Estados Unidos concluiu que precisava de uma contramedida. O Projeto Vírion de Imunidade Total (PVP) foi criado oficialmente em 15 de setembro de 2073.}
+{233}{}{2075. Ficou claro que a melhor maneira de combater as novas armas biológicas era alterar o DNA não infectado para torná-lo resistente a infecções virais comuns.}
+{234}{}{2076. Efeitos colaterais imprevistos do PVP começaram a surgir no início de 2076. Os animais de laboratório apresentaram crescimento anormal e aumento de atividade cerebral.}
+{235}{}{O governo dos Estados Unidos tomou conhecimento das descobertas e, por razões de segurança nacional, enviou uma equipe para proteger e supervisionar o projeto, então rebatizado de VEF (Vírus Evolucionário Forçado).}
+{236}{}{2077. O VEF está quase pronto. Os testes com animais de laboratório têm uma taxa de sucesso de quase 100%. O tamanho e a densidade muscular aumentam cerca de 60%, e a inteligência pode aumentar em 200%.}
+{237}{}{Os efeitos em seres humanos ainda são desconhecidos, embora sejam promissores em teoria.}
+{238}{}{Para dar continuidade aos testes, as Forças Armadas constroem um grande centro na Base Militar Mariposa, no centro da Califórnia. No novo centro, os testes com o VEF prosseguem com militares voluntários.}
+{239}{}{Comando recebido:                           Comando executado}
+{240}{}{Acesso negado}

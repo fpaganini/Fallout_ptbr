@@ -105,7 +105,7 @@
 {181}{}{Que seja. Eu preciso fazer mais algumas perguntas.}
 {182}{}{Sim, bem, e estúpido.}
 {183}{}{Certo, obrigado. Apesar disso, eu realmente deveria ir agora.}
-{184}{Gen_26}{Então você precisa ter certeza. Porque estar na incerteza is bound to get you killed.}
+{184}{Gen_26}{Então trate de ter certeza. A dúvida ainda vai acabar matando você.}
 {185}{}{O mais que eu souber, com mais certeza eu estarei.}
 {186}{Gen_28}{Olha, eu não tenho tempo para um estoria assim comprida agora. Aqui. Todos nos crescemos disto.}
 {187}{Gen_29n}{Há rumores a respeito das caravanas desaparecidas no Hub, assim como de um estranho exercito brewing nas montanhas do leste.}

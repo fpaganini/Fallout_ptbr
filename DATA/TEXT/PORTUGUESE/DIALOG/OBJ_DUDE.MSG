@@ -553,7 +553,7 @@ ring de boxe.  Ele faz muito dinheiro e compra muitas coisas do
  tolerancia e paz.}
 {18102}{}{A Catedral é a ways para o sul, pela baia. As Crianças são uma
  religiao pacifica.}
-{18103}{}{Eles estão no lado oeste. They are very vicious and have lots of traps.}
+{18103}{}{Eles ficam do lado oeste. São cruéis e têm um monte de armadilhas.}
 {18104}{}{Eles estão no lado leste. Eles usam algum tipo de facas high-tech.}
 {18105}{}{Eles estão alem dos Seguidores ao norte. Eles vendem armas para as gangues.}
 {18106}{}{Nós negociamos com eles. Eles são a maior cidade que eu conheco.}

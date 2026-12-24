@@ -89,10 +89,7 @@
 {169}{}{Apenas durma, ok?}
 {170}{}{Você está brincando?  Bem... uh... ele... ele pediu a você pessoalmente?}
 {171}{}{Sim, ele pediu.}
-{172}{}{Man, that was one hell of a battle!  You did well in there.  Now that Decker and Kane are gone the rest of the
- Underground will fall very shortly.  Without leadership, organizations like that can't last.  Nobody around here is smart
- enough to take up the reigns.}
-{173}{}{Well, here's the rest of your reward.  Thanks again for your help.  This city owes you a debt of gratitidue.
-  [The Sheriff hands you 1000 caps]}
+{172}{}{Caramba, que batalha! Você mandou bem lá dentro. Agora que Decker e Kane já eram, o resto do Submundo vai cair rapidinho. Uma organização dessas não dura sem liderança. Ninguém por aqui tem cabeça pra assumir o comando.}
+{173}{}{Aqui está o resto da sua recompensa. Obrigado de novo pela ajuda. A cidade tem uma dívida de gratidão com você. [O xerife entrega 1.000 tampinhas.]}
 {174}{}{Nós podemos sair tão breve quanto você estiver pronto.}
 {175}{}{Deixe-me saber quando você estiver pronto. Nós esperaremos por você, mas não demore muito.}

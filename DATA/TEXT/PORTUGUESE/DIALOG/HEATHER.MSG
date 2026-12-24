@@ -90,7 +90,7 @@
 # consider Male.
 
 {137}{}{Certo. Obrigado a você pela sua ajuda.}
-{138}{}{Not really. Just that I think it is a male and probably a scholar or guard.}
+{138}{}{Não muito. Só acho que é um homem, provavelmente um estudioso ou guarda.}
 # is is refering to a male spy. Scholar and guard are male.
 
 {139}{}{Certo. Obrigado a você pela sua ajuda.}

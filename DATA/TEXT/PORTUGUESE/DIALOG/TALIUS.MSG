@@ -20,7 +20,7 @@
 {117}{}{Muito esperto. Morrer agora.}
 {118}{}{Eu me desculp. Eu esqueço eu mesmo as vezes. Você gostaria de um pouco de ajuda cerebral?}
 {119}{}{Sim. Vocês!}
-{120}{}{You hep. You hep!}
+{120}{}{Você ajúda. Você ajúda!}
 {121}{}{Aqui. Tome estas pilulas bonitas. Tornam você mais esperto.}
 {122}{}{Sim, }
 {123}{}{. Eu estou entusiastico que você reconhece sua nomenclatura

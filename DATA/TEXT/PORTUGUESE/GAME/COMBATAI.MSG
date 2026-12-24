@@ -4091,7 +4091,7 @@
 {5140}{}{Gack!}
 {5141}{}{Argh!}
 {5142}{}{Grrr!}
-{5143}{}{Oof! You scrags are all alike}
+{5143}{}{Uff! Vocês, trapos, são todos iguais!}
 {5144}{}{Eu comerei seu figado por isso!}
 {5145}{}{}
 {5146}{}{Oof!}
@@ -4998,7 +4998,7 @@
 #
 # target hit in torso
 #
-{6037}{}{}
+{6037}{}{Caramba! Isso doeu pra valer!}
 {6038}{}{Oof!}
 {6039}{}{Ouch!}
 {6040}{}{Oof! Minhas costelas doem}
@@ -5358,7 +5358,7 @@
 #
 # attacking (10)
 #
-{6412}{}{We gonna add your skull to our collection}
+{6412}{}{Vamos botar seu crânio na nossa coleção!}
 {6413}{}{Sinta-se livre para gritar}
 {6414}{}{Vou apreciar isto.}
 {6415}{}{}
@@ -6784,7 +6784,7 @@
 # target being missed (6)
 #
 {7822}{}{Isso e patetico de verdade}
-{7823}{}{You're in way over your head!}
+{7823}{}{Você se meteu numa briga grande demais!}
 {7824}{}{Eu ainda consigo manejar a mim mesmo em uma luta}
 {7825}{}{Você não consegue ter o trabalho feito}
 {7826}{}{Esse foi seu ultimo tiro!}
@@ -6884,7 +6884,7 @@
 # target being missed (6)
 #
 {7922}{}{Isso e patetico de verdade}
-{7923}{}{You're in way over your head!}
+{7923}{}{Você se meteu numa briga grande demais!}
 {7924}{}{Eu não acho que você possa acertar o alvo}
 {7925}{}{Você não consegue ter o trabalho feito}
 {7926}{}{Esse foi seu ultimo erro}

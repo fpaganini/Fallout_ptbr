@@ -7,7 +7,7 @@
 {103} {} {Uau, o que aconteceu com seu rosto?}
 {104} {} {Uau, você é muito esperto para um carniçal.}
 {105} {} {Nuh-uh?}
-{106} {Set01} {Horário simples. Eu estou definido. Eu estou no comando. Pegue?}
+{106} {Set01} {É simples. Eu sou Set. Eu é que mando aqui. Entendeu?}
 {107} {} {De acordo com minhas informações, você é apenas um servo de segunda categoria.}
 {108} {} {Entendi. }
 {109} {} {Mais alguma coisa que eu deva saber?}

@@ -8,4 +8,4 @@
 {105}{}{Você fumble com a prateleira por um momento mas você falha em realizar
  algo.}
 {200}{}{A prateleira esta cheia com livros religiosos e filosoficos.}
-{201}{}{The latch will not budge.}
+{201}{}{O trinco não sai do lugar.}

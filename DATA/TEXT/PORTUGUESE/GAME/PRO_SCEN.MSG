@@ -189,7 +189,7 @@
 {9500}{}{Cadeira}
 {9501}{}{Uma cadeira velha apodrecendo feita de um antigo assento de carro.}
 {9600}{}{Cadeira}
-{9601}{}{Uma velha cadeira fedida que costumava ser um assento de carro. The springs have lost their spring.}
+{9601}{}{Uma cadeira velha e fedida que já foi banco de carro. As molas perderam a elasticidade.}
 {9700}{}{Cadeira}
 {9701}{}{Uma velha cadeira fedida apodrecendo assentada nos tijolos por suporte. Parece bastante desconfortável.}
 {9800}{}{Sofá}
@@ -394,7 +394,7 @@
 {20500}{}{Poste com Direções}
 {20501}{}{O sinal neste poste parece um pouco enferrujado.}
 {20600}{}{Colchão Velho}
-{20601}{}{An old, beat-up mattress. You think you see some sort of small bug-like critter infesting it.}
+{20601}{}{Um colchão velho e surrado. Parece estar infestado de bichinhos parecidos com insetos.}
 {20700}{}{Colchão Velho}
 {20701}{}{Mesmo se você fosse dormir sozinho nesta coisa, você não estaria dormindo só.}
 {20800}{}{Cama}
@@ -1574,7 +1574,7 @@
 {82401}{}{Os monitores estão em boa condição.}
 {82500}{}{Parede}
 {82600}{}{Porta do Banco}
-{82601}{}{A very sturdy bank vault door. The door looks very secure.}
+{82601}{}{Uma porta de cofre de banco bem robusta. Parece muito segura.}
 {82700}{}{Luz}
 {82701}{}{Uma luz de segurança.}
 {82800}{}{Luz}
@@ -1582,15 +1582,15 @@
 {82900}{}{Pilar}
 {82901}{}{Este pilar é o pedaço do show da praça de Shady Sands. Ele diz estórias para lembrar o povo da esperança e paz.}
 {83000}{}{Receptáculo do Robô}
-{83001}{}{Este is a robot recharging bay. When not in service, robots will dock here to shut down and recharge.}
+{83001}{}{Uma estação de recarga para robôs. Fora de serviço, eles se acoplam aqui para desligar e recarregar.}
 {83100}{}{Receptáculo do Robô}
-{83101}{}{Este is a robot recharging bay. When not in service, robots will dock here to shut down and recharge.}
+{83101}{}{Uma estação de recarga para robôs. Fora de serviço, eles se acoplam aqui para desligar e recarregar.}
 {83200}{}{Receptáculo do Robô}
-{83201}{}{Este is a robot recharging bay. When not in service, robots will dock here to shut down and recharge.}
+{83201}{}{Uma estação de recarga para robôs. Fora de serviço, eles se acoplam aqui para desligar e recarregar.}
 {83300}{}{Receptáculo do Robô}
-{83301}{}{Este is a robot recharging bay. When not in service, robots will dock here to shut down and recharge.}
+{83301}{}{Uma estação de recarga para robôs. Fora de serviço, eles se acoplam aqui para desligar e recarregar.}
 {83400}{}{Receptáculo do Robô}
-{83401}{}{Este is a robot recharging bay. When not in service, robots will dock here to shut down and recharge.}
+{83401}{}{Uma estação de recarga para robôs. Fora de serviço, eles se acoplam aqui para desligar e recarregar.}
 {83500}{}{Máquina}
 {83501}{}{Esta máquina tem algo a ver com as baías de serviço dos robôs. Não parece particularmente interessante.}
 {83600}{}{Máquina}

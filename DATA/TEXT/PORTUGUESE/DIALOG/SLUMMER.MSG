@@ -126,7 +126,7 @@
 {226}{}{Sabe, aquela que esta na sua mao?}
 {227}{}{Ah, essa arma.}
 {228}{}{Um, esta carregada?}
-{229}{}{I don't know much. The mind of o Mestre is só great.. I do know that the Children are marching north. We will take control of all of the settlements, and baptize everyone! The baptism will change us and bring us closer to God, só we can have peace and unity, and there will never be war or destruction again!}
+{229}{}{Não sei muito. A mente do Mestre é grandiosa... Sei que as Crianças estão marchando para o norte. Vamos tomar todos os povoados e batizar todo mundo! O batismo vai nos transformar e nos aproximar de Deus. Assim viveremos em paz e união, e nunca mais haverá guerra ou destruição!}
 {230}{}{É aonde esta a fonte de batismo?}
 {231}{}{Isso soa como se ele fosse jogar todos no virus FEV-2!}
 {232}{}{Que dia maravilhoso esse vai ser!}

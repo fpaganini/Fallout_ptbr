@@ -7,7 +7,7 @@
 {106}{}{Ei, você! Pare de tentar se esconder, ou saia!}
 {107}{}{O que?}
 {108}{}{Ei, eu posso fazer a você algumas perguntas?}
-{109}{}{Can you spare a few caps?}
+{109}{}{Tem umas tampinhas pra me dar?}
 {110}{}{Deixe pra lá, lamento.}
 {111}{}{Uuuh?}
 {112}{}{Eu estou no dever. Faça rapidamente.}

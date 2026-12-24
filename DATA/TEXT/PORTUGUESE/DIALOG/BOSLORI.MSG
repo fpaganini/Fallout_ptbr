@@ -19,10 +19,7 @@
 {119}{}{Mas claro, mas custa muito e consome tempo.}
 {120}{}{Detalhes?}
 {121}{}{Certo, deixa pra lá.}
-{122}{}{Well, I can help make you stronger, more perceptive, increase
- your endurance, help improve your learning process, and
- increase your dexterity. Which would you like more
- information on? I can only do each operation once.}
+{122}{}{Bem, posso melhorar sua Força, Percepção, Resistência, Inteligência ou Agilidade. Sobre qual delas você quer saber mais? Só posso fazer cada operação uma vez.}
 {126}{}{Certo, de qual operação você queria falar a respeito?}
 {127}{}{Força.}
 {128}{}{Percepção.}
@@ -30,52 +27,28 @@
 {130}{}{Inteligência.}
 {131}{}{Agilidade.}
 {132}{}{Deixa pra lá.}
-{133}{}{That's easy to do but there's a long recovery time. It only
- costs 2000 scripts but takes 3 weeks to heal.}
+{133}{}{É uma operação simples, mas a recuperação demora. Custa só 2.000 tampinhas, mas leva três semanas para você se recuperar.}
 {135}{}{Eu a farei!}
 {136}{}{Eu passarei.}
-{137}{}{Now that's a difficult operation. It costs 4000 scripts, but
- the recovery from this operation is only a week.}
-{139}{}{This one's not that difficult. It takes about a week and
- will cost 3000 scripts.}
-{141}{}{This is the most complex and dangerous! It'll take 3 weeks
- and costs 6000 scripts.}
-{143}{}{This isn't that tough of an operation but it is very costly
- and time consuming. It will take 3 weeks and cost 5000
- scripts.}
-{146}{}{Certo, aí vai você. Eu espero que o foam não irrite sua pele.}
+{137}{}{Essa operação é difícil. Custa 4.000 tampinhas, mas a recuperação leva só uma semana.}
+{139}{}{Essa não é tão difícil. Leva cerca de uma semana e custa 3.000 tampinhas.}
+{141}{}{Essa é a mais complexa e perigosa! Leva três semanas e custa 6.000 tampinhas.}
+{143}{}{A operação em si não é tão difícil, mas é cara e demorada. Leva três semanas e custa 5.000 tampinhas.}
+{146}{}{Pronto. Espero que a espuma não tenha irritado sua pele.}
 {147}{}{Eu lamento, mas eu não posso ajudar se você não tem o dinheiro.}
-{148}{}{Eu estou sorry, but you are an outsider. After you're in the
- Brotherhood for ten years or só I'll be able to do the
- operation for free, but we have expenses and you're not a
- regular working member of the Brotherhood, yet.}
+{148}{}{Sinto muito, mas você é de fora. Depois de uns dez anos na Irmandade, posso operar de graça. Por enquanto, temos despesas e você ainda não é membro efetivo.}
 {149}{}{Deixe-me saber quando você tem os fundos.}
 {153}{}{Você queria perguntar sobre outra?}
-{154}{}{Okay, here goes nothing . . . Just kidding. We can start right
- away. (She gases you and you slowly slip away.)}
-{156}{}{So how are we feeling? (You can already tell the difference.)
- You're quite a talkative person in your sleep. You're free
- to go! Good day.}
-{159}{}{Out with the old and in with the new . . . (You drop like a rock
- into an abyss.)}
-{161}{}{You look exactly the same, but how do you feel? (All of your
- senses feel much sharper.) Well, you're taking up valuable
- bed space. Get going!}
-{164}{}{I hope you have a heart . . . (She winks at you as you fall
- under.)}
-{166}{}{Well, you look a little bulkier. (You feel great!) Well, let
- me know if there are any problems.}
-{168}{}{Now where's the brain again? What's this thing supposed to do?
- (You try to fight the drugs but it's a losing battle.)}
-{170}{}{Well, it looks like I got it all back in and everything's
- running great. (It's as if the pathways of your thoughts
- have direct links to everywhere in your head and your
- memories are much crisper.) Take it easy.}
-{174}{}{All right, let's give it a spin. (The drugs, are só . . .
- friendly. Your slumber comes quickly.)}
-{176}{}{Okay you're ready for duty. (You flex your muscles and can
- feel the increased speed and control.) All I ask of you is
- to please not damage my masterpiece.}
+{154}{}{Certo, seja o que Deus quiser... Brincadeira. Podemos começar agora mesmo. (Ela aplica o gás e você perde a consciência aos poucos.)}
+{156}{}{Então, como estamos? (Você já sente a diferença.) Você fala bastante enquanto dorme. Já pode ir! Passe bem.}
+{159}{}{Fora com o velho, venha o novo... (Você despenca como uma pedra num abismo.)}
+{161}{}{Por fora, nada mudou. E como você se sente? (Todos os seus sentidos estão bem mais aguçados.) Bom, você está ocupando um leito. Pode ir!}
+{164}{}{Espero que você tenha coração... (Ela pisca para você enquanto a anestesia faz efeito.)}
+{166}{}{Você parece ter ganhado um pouco de massa. (Você se sente muito bem!) Se tiver algum problema, me avise.}
+{168}{}{Onde fica mesmo o cérebro? Pra que serve isto aqui? (Você tenta resistir à anestesia, mas não adianta.)}
+{170}{}{Parece que consegui pôr tudo de volta e está tudo funcionando bem. (É como se seus pensamentos tivessem acesso direto a todos os cantos da sua mente, e suas lembranças estivessem muito mais nítidas.) Vá com calma.}
+{174}{}{Certo, vamos ver o que dá. (A anestesia parece tão... agradável. Você logo adormece.)}
+{176}{}{Pronto, já pode voltar à ativa. (Você flexiona os músculos e sente que ganhou velocidade e controle.) Só peço que cuide bem da minha obra-prima.}
 {200}{}{Você vê o assistente da Doutora.}
 {279}{}{Você deveria ver a Doutora.}
 {280}{}{Ela é a Doutora, não eu.}
@@ -87,12 +60,7 @@
 {286}{}{Ela apenas gosta de provocar, não se preocupe.}
 {300}{}{Eu lamento, mas esta operação não ajudará você.}
 
-{400}{}{Hmmm. If anyone here needs an Intelligence Enhancement, it
- would be you. In fact, I'll do it for 3000 caps instead of the 6000
- you would normally need for the operation. I can't guarantee that it
- will help you, but I think it would be worth a try. It will also
- take 3 weeks of recovery time. You probably don't understand this
- though, do you?}
+{400}{}{Hmmm. Se alguém aqui precisa melhorar a Inteligência, é você. Faço por 3.000 tampinhas, em vez das 6.000 que a operação normalmente custa. Não garanto que vá ajudar, mas acho que vale tentar. A recuperação leva três semanas. Você provavelmente nem entendeu, né?}
 {401}{}{Mim querer esperto.}
 {402}{}{Não querer.}
 {403}{}{Você está irradiado ou ferido? Eu ajudarei você se eu puder.}
@@ -102,10 +70,7 @@
 {407}{}{Certo. Você está acordado. Vamos ver aqui. Você se sente mais esperto?}
 {408}{}{Hunh?}
 {409}{}{Sim!}
-{410}{}{Damn! It was a failure. Well I didn't have much to work with.
- Sorry, you're just an idiot and will most likely remain an idiot. We
- can only do the operation once, sorry to say.}
-{411}{}{It was a success! I was able to increase your IQ to an acceptable
- level. How does it feel to have half a brain?}
+{410}{}{Droga! Não funcionou. Também não tinha muito com que trabalhar. Sinto muito, você é idiota e provavelmente vai continuar assim. Só dá pra fazer a operação uma vez.}
+{411}{}{Deu certo! Consegui aumentar seu QI até um nível aceitável. Como é ter meio cérebro?}
 {412}{}{Está ótimo. Obrigado Dra. Tchau.}
 {413}{}{Aí vai você. Tudo melhor.}

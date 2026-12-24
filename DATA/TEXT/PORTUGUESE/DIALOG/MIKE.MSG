@@ -9,6 +9,6 @@
 {108}{}{Você sabe aonde eu posso achar um Chip da Agua?}
 {109}{}{Obrigado pela informação. Tchau.}
 {110}{}{Chip da Agua? O que é você? Drogado? Um chip feito de água?}
-{111}{}{Don't you be mouthing off to me, punk. Agora eu vou ter que por você no chao.}
+{111}{}{Não vem falar assim comigo, moleque. Agora vou ter que mandar você pra debaixo da terra.}
 {112}{}{Eu não sou daqui. Em qual parte da cidade eu estou?}
 {113}{}{Deixa pra lá. Tchau.}

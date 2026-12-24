@@ -1,4 +1,4 @@
-{100}{}{You see Vree.}
+{100}{}{Você vê Vree.}
 {101}{Vree00}{Eu lamento, you're disrupting my meditation. Por favor leave.}
 {102}{}{Eu lamento. Eu voltarei outra hora.}
 {103}{}{Eu voltarei.}

@@ -11,7 +11,7 @@
 {110}{}{Em algum lugar por aqui estão os planos dos Seguidores.}
 {111}{}{Eu estou certo de que os Seguidores tinham uma lista de todos os seus aliados.}
 {112}{}{Aqueles tolos deveriam ter feito melhor do que mexer com o nosso deus!}
-{113}{}{Be gone, lest you end up as those foolish Seguidores.}
+{113}{}{Vá embora, ou vai acabar como aqueles tolos dos Seguidores.}
 {114}{}{Ninguem shall hinder a limpeza das terras devastadas.}
 {115}{}{Nós oferecemos a eles paz. Eles procuraram guerra.}
 {116}{}{De onde aquele ghoul tolo veio?}

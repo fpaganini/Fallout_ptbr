@@ -4,7 +4,7 @@
 {103}{}{. O que você faz por aqui?}
 {104}{}{Eu não sou ninguém especial. Você pode me dizer sobre seu acampamento?}
 {105}{}{Hroo?}
-{106}{}{Eu sou aquela queo will sweep you off your feet, docinho.}
+{106}{}{Sou eu que vou fazer você perder o chão, meu bem.}
 {107}{}{Como uma conselheira, eu faco ter certeza de que nenhum low-lifes
  causem qualquer problema para o Garl.}
 {108}{}{É como você faz isso?}

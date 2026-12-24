@@ -96,7 +96,7 @@
 {186}{}{Minha resignacao. Eu decidi não fazer seu teste estúpido.}
 {187}{}{Eu não entendi ainda.}
 {188}{}{Aqui esta o colar . . .}
-{189}{LOX_29}{Há! Há! Muito bem! Parabens. Você e agora um membro do mundialmente famoso Circulo dos Ladroes. Vamos pegar a Jasmine aqui e and throw a topper, shall we?}
+{189}{LOX_29}{Ha! Ha! Muito bem! Parabéns. Você agora faz parte do mundialmente famoso Círculo dos Ladrões. Vamos chamar a Jasmine e comemorar, que tal?}
 {190}{LOX_30}{Ah, que engracado. Apesar disso, eu realmente devo dizer a você, que eu não me importo muito com este tipo de piada. Kind of a chuckle. O tipo de coisa de poe-mais-uma-no-velho-Loxley. Digo isto a você. Mais uma chance. Traga o colar aqui.}
 {191}{LOX_31}{Você e realmente apenas uma completa dor no traseiro, não e?}
 {192}{LOX_32}{Estupido! Ah. Eu estou tão desapontado que você se sinta deste modo. Ah, bem, nosso pequeno Circulo tera que continuar sem sua presença cintilante. Tao triste. Jasmine, a porta pro nosso convidado. É sem privelegios de retorno, hmm?}

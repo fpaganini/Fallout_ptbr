@@ -76,13 +76,8 @@
 {172}{}{Diga-me sobre as caravanas desaparecidas.}
 {173}{}{Oi.}
 {174}{}{Um, ugh!}
-{175}{}{I had a friend who worked for him once. When the assignment went bad, he ran back to Decker for
- reinforcements. Decker called him a fool, and he had him lobotomized as an example to others. We don't
- like Decker very much around here.}
-{176}{}{What rumors do you want to hear? The Water Merchants are playing games. Decker's squeezing merchants
- for more protection. The Children of the Cathedral sacrificed it to their god. The Deathclaw até it. Rumors
- ain't worth nothing. The world's full of rumor and suspicion, and empty of truth. Look for fact, not
- fiction. But why are you asking? You had friends on the caravan?}
+{175}{}{Tive um amigo que trabalhou pra ele. Quando a missão deu errado, ele voltou ao Decker pra pedir reforços. Decker chamou meu amigo de idiota e mandou fazer uma lobotomia nele pra servir de exemplo. Ninguém aqui gosta muito do Decker.}
+{176}{}{Que boato você quer ouvir? Os Mercadores de Água estão armando alguma. Decker está cobrando mais dos comerciantes pela proteção. As Crianças da Catedral ofereceram a caravana em sacrifício ao deus deles. A Deathclaw devorou todo mundo. Boato não vale nada. Sobra desconfiança neste mundo e falta verdade. Procure os fatos, não a invenção. Mas por que a pergunta? Tinha amigos na caravana?}
 {177}{}{Eu não posso falar sobre meus motivos.}
 {178}{}{Eu prometi a um amigo que eu olharia sobre isso.}
 {179}{}{Eu preciso de água para minha cidade e não posso afford to have caravans disappear.}

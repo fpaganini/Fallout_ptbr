@@ -55,3 +55,6 @@
 {135}{}{Os Far Go Traders são ótimos para trabalhar.}
 {136}{}{Eu gosto de trabalhar para os comerciantes de longe; eles não assumem riscos estúpidos.}
 {137}{}{As caravanas da caravana carmesim são as melhores.}
+{138}{}{A Caravana Carmesim paga tão bem que vou me aposentar em um ano.}
+{139}{}{Fale com o outro guarda se quiser voltar com a gente.}
+{140}{}{Aqui estão suas tampinhas. Se puder, uma ajuda na volta cairia bem.}

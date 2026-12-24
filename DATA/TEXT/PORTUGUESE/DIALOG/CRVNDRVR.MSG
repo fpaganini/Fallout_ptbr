@@ -68,8 +68,7 @@
 {161}{}{Tenha uma vida! }
 {162}{}{Ah? É quanto a todas as pessoas menos afortunadas bem debaixo do seu nariz?}
 {163}{}{Você esta certo. Eu posso ter outro trabalho ou o que?}
-{164}{}{O que?  I don't know what you're talking about! Ah, you mean the skags?  They don't count. They choose
- to live that way.}
+{164}{}{O quê? Não sei do que você está falando! Ah, você quer dizer aqueles trapos? Eles não contam. Vivem assim porque querem.}
 {165}{}{Eu creio que você esta certo.}
 {166}{}{Você me deixa doente.}
 {167}{}{Eu tive que ir.}

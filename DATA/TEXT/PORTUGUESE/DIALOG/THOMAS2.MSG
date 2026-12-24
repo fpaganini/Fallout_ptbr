@@ -30,10 +30,7 @@
 {122}{}{Armas pra corpo-a-corpo.}
 {123}{}{Arremesso.}
 {124}{}{Nada, lamento.}
-{125}{}{Why I ought to throw you right out of my room, but I'm a nice old
- man. The Elders said no new initiate training but...I might be able to
- help. They probably didn't have you in mid when they said that. What are
- you looking to train in?}
+{125}{}{Eu devia botar você pra fora do meu quarto, mas sou um velho bonzinho. Os Anciãos proibiram o treinamento de novos iniciados, mas... talvez eu possa ajudar. Duvido que estivessem pensando em você quando disseram isso. O que você quer aprender?}
 {126}{}{Ola de novo. Bom ver você. Não seja timido, eu não mais durmo muito.
  Você esta procurando por mais treinamento? O que será hoje... Eu quero
  dizer, esta noite?}

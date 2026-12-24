@@ -119,9 +119,7 @@
 {185}{}{Maldicao! Lamento que eu perguntei.}
 {186}{}{Obrigado, outra pergunta sobre os mercadores . . .}
 {187}{}{Obrigado, tchau.}
-{188}{}{Bem, ele criou o conselho da cidade e definiu um limite no preço da água. Pessoalmente eu acho que
- eles deveriam ter beat os tar out of them - oh, lamento. Eu quero dizer que eles deveriam ter mostrado
- pra eles quem é o chefe.}
+{188}{}{Bom, ele criou o conselho da cidade e pôs um limite no preço da água. Por mim, deviam ter dado uma surra neles... Ah, desculpe. Quero dizer que deviam ter mostrado quem manda.}
 {189}{}{Otimo. Eu não precisava de tanta informação mas obrigado assim mesmo.}
 {190}{}{Obrigado, outra pergunta sobre os mercadores . . .}
 {191}{}{Obrigado, tchau.}
